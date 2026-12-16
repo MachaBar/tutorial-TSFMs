@@ -10,7 +10,6 @@ tutorial-TSFMs/
 │   └── vic_electricity.csv
 ├── notebooks/
 │   ├── get_started_forecasting.ipynb
-│   └── get_started_imputation.ipynb
 ├── pyproject.toml
 ├── requirements.txt
 └── uv.lock
