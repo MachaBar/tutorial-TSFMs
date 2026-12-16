@@ -26,16 +26,43 @@ cd tutorial-TSFMs
 
 ### 2. Ajouter les checkpoints
 
-Remplacer le dossier `checkpoints/` du dépôt par le dossier `checkpoints/` qui vous a été envoyé (contenu de `checkpoints.zip`). Il doit contenir :
+Les checkpoints des modèles (~1 Go) ne sont pas sur le git : ils sont envoyés à part dans `checkpoints.zip`.
 
-```
-checkpoints/
-├── TS-ICL/
-├── TiRex-2/
-└── chronos-2/
-```
+1. Copier `checkpoints.zip` **à la racine du dépôt** (dans le dossier `tutorial-TSFMs/`, à côté de ce README).
+2. Le décompresser depuis ce dossier, en écrasant le dossier `checkpoints/` vide du dépôt :
 
-Chaque dossier doit contenir tous les fichiers du modèle (par exemple `chronos-2/` : `config.json` **et** `model.safetensors`).
+   - Linux / macOS (terminal) :
+
+     ```bash
+     unzip -o checkpoints.zip
+     ```
+
+   - Windows (PowerShell) :
+
+     ```powershell
+     Expand-Archive -Path checkpoints.zip -DestinationPath . -Force
+     ```
+
+   Sur macOS, éviter le double-clic sur le zip : il crée un dossier `checkpoints 2` au lieu de remplir `checkpoints/`.
+
+3. Vérifier le résultat :
+
+   ```bash
+   ls checkpoints/*
+   ```
+
+   On doit obtenir exactement cette arborescence, avec les fichiers des modèles directement dans chaque dossier :
+
+   ```
+   checkpoints/
+   ├── TS-ICL/
+   ├── TiRex-2/
+   └── chronos-2/        # config.json + model.safetensors
+   ```
+
+   Si les dossiers se retrouvent un niveau trop bas (par exemple `checkpoints/checkpoints/TS-ICL/`), les remonter d'un cran dans `checkpoints/`.
+
+Le zip peut ensuite être supprimé ; de toute façon, il est ignoré par git.
 
 ### 3. Installer les dépendances (Python 3.12)
 
@@ -66,4 +93,4 @@ Avec VS Code, sélectionner le noyau `.venv` du dépôt (en haut à droite du no
 
 ## Crédits
 
-Adapté du [workshop Enedis TSFM](https://github.com/EtienneLnr/workshop-enedis-tsfm) d'Etienne ([@EtienneLnr](https://github.com/EtienneLnr)).
+Adapté du [workshop Enedis TSFM](https://github.com/EtienneLnr/workshop-enedis-tsfm) d'Etienne Le Naour ([@EtienneLnr](https://github.com/EtienneLnr)).
