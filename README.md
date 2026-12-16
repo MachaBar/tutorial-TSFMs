@@ -1,6 +1,6 @@
 # Atelier TSFMs CSC DS&IA
 
-Atelier d'introduction aux *Time Series Foundation Models* (TSFM) : prévision et imputation de séries temporelles avec **TS-ICL**, **Chronos-2** et **TiRex-2**.
+Atelier d'introduction aux *Time Series Foundation Models* (TSFM) : prévision de séries temporelles avec **TS-ICL**, **Chronos-2** et **TiRex-2**.
 
 ```
 tutorial-TSFMs/
